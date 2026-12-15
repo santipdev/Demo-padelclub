@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Major Padel Club | Villa Carlos Paz</title>
+<meta name="description" content="Canchas profesionales, bar y quincho, clases para todos los niveles y vestuarios en Villa Carlos Paz. Reservá tu turno por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noche:#0b1424;
+  --cancha:#16356b;
+  --cancha-osc:#102a56;
+  --latón:#c8a45a;
+  --marfil:#f1ece0;
+  --niebla:#9fb0c9;
+  --bola:#d9f24a;
+  --coral:#ff7a59;
+  --arena:#f4ead2;
+  --linea:rgba(241,236,224,.16);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--noche);color:var(--marfil);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--latón);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:12px}
+.lead{color:var(--niebla);max-width:52ch;margin-bottom:36px}
+
+/* aviso demo */
+.demo{background:var(--latón);color:#1a1405;text-align:center;font-size:.85rem;padding:8px 16px;font-weight:500}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(11,20,36,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.marca{font-family:var(--serif);font-style:italic;font-size:1.6rem;text-decoration:none;color:var(--marfil)}
+.marca small{font-family:var(--sans);font-style:normal;font-size:.7rem;color:var(--latón);margin-left:6px;letter-spacing:.08em}
+.nav a.btn-mini{background:var(--latón);color:#1a1405;text-decoration:none;font-weight:600;font-size:.9rem;padding:9px 16px;border-radius:999px}
+.nav ul{display:none;list-style:none;gap:26px}
+.nav ul a{text-decoration:none;color:var(--niebla);font-size:.95rem}
+.nav ul a:hover{color:var(--marfil)}
+@media(min-width:820px){.nav ul{display:flex}}
+
+/* hero */
+.hero{position:relative;padding:84px 0 110px;overflow:hidden;background:radial-gradient(circle at 88% 18%,rgba(217,242,74,.28),transparent 38%),linear-gradient(180deg,#1f4fa3,var(--cancha-osc) 60%,var(--noche))}
+.hero .pelota{position:absolute;inset:auto;right:-30px;top:40px;width:150px;height:150px;height:150px;opacity:.95}
+@media(min-width:820px){.hero .pelota{right:8%;top:70px;width:230px;height:230px}}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(3.4rem,15vw,8rem);font-style:italic;font-weight:600;letter-spacing:-.01em}
+.hero h1 span{display:block;font-style:normal;font-size:.34em;letter-spacing:.02em;color:var(--latón);margin-top:6px}
+.hero p{max-width:46ch;color:var(--marfil);opacity:.88;margin:24px 0 32px;font-size:1.1rem}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;font-size:1rem;border:0;cursor:pointer;font-family:var(--sans)}
+.btn-wa{background:var(--latón);color:#1a1405}
+.btn-wa:hover{background:#d8b56b}
+.btn-out{border:1px solid var(--linea);color:var(--marfil)}
+.btn-out:hover{border-color:var(--latón)}
+.datos{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:40px;color:var(--niebla);font-size:.95rem}
+
+/* servicios */
+.claro{background:var(--arena);color:var(--noche);overflow-x:clip}
+.claro .lead{color:#43526c}
+.banda{background:var(--bola);color:#14200a;padding:16px 0;font-weight:600}
+.banda .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:.98rem}
+.fila{display:grid;gap:26px;align-items:center;margin-bottom:64px}
+.marco{position:relative;padding-bottom:14px}
+.marco::before{content:"";position:absolute;inset:16px 0 0 16px;background:var(--c);border-radius:24px}
+.foto{position:relative;z-index:1;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:var(--c)}
+.foto svg,.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.txt h3{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:10px}
+.txt p{color:#33425c;max-width:46ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{background:var(--c);color:var(--t,#fff);padding:7px 15px;border-radius:999px;font-size:.9rem;font-weight:500}
+.c-azul{--c:#1f4fa3;--t:#fff}.c-lima{--c:var(--bola);--t:#14200a}.c-oro{--c:var(--latón);--t:#1a1405}.c-coral{--c:var(--coral);--t:#2a0d05}
+@media(min-width:820px){
+  .fila{grid-template-columns:1fr 1fr;gap:72px}
+  .fila.inv .marco{order:2}
+  .fila.inv .marco::before{inset:16px 16px 0 0}
+}
+
+/* turnos */
+#turnos{background:var(--cancha-osc);border-block:1px solid var(--linea)}
+.panel{background:var(--noche);border:1px solid var(--linea);border-radius:18px;padding:22px}
+.dias{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}
+.dia{flex:0 0 auto;background:transparent;color:var(--niebla);border:1px solid var(--linea);border-radius:12px;padding:10px 16px;font:500 .95rem var(--sans);cursor:pointer}
+.dia[aria-pressed="true"]{background:var(--marfil);color:var(--noche);border-color:var(--marfil)}
+.grilla{overflow-x:auto}
+table{border-collapse:separate;border-spacing:6px;width:100%;min-width:460px}
+th{font-weight:500;color:var(--niebla);font-size:.9rem;text-align:center;padding-bottom:4px}
+th:first-child,td:first-child{text-align:left;color:var(--niebla);font-size:.9rem;white-space:nowrap}
+.slot{width:100%;padding:11px 0;border-radius:10px;border:1px solid var(--linea);background:transparent;color:var(--marfil);font:500 .9rem var(--sans);cursor:pointer}
+.slot:hover{border-color:var(--latón)}
+.slot[disabled]{background:rgba(255,255,255,.05);color:#64738c;border-color:transparent;text-decoration:line-through;cursor:not-allowed}
+.slot[aria-pressed="true"]{background:var(--latón);color:#1a1405;border-color:var(--latón)}
+.resumen{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:20px}
+.resumen p{color:var(--niebla)}
+.resumen strong{color:var(--marfil)}
+.nota{font-size:.85rem;color:var(--niebla);margin-top:14px}
+
+/* pasos */
+.pasos{display:grid;gap:18px;list-style:none;counter-reset:p}
+.pasos li{counter-increment:p;padding:22px;border:1px solid var(--linea);border-radius:16px}
+.pasos li::before{content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--latón);color:#1a1405;font-weight:600;margin-bottom:12px}
+.pasos h3{font-size:1.5rem;margin-bottom:4px}
+.pasos p{color:var(--niebla)}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
+
+.claro .pasos li{background:#fff;border-color:rgba(11,20,36,.1)}
+.claro .pasos p{color:#43526c}
+.pasos li:nth-child(1)::before{background:var(--bola);color:#14200a}
+.pasos li:nth-child(3)::before{background:#1f4fa3;color:#fff}
+/* ubicación */
+.ubic{display:grid;gap:28px}
+.ubic iframe{width:100%;height:320px;border:0;border-radius:16px;filter:grayscale(.3) contrast(1.05)}
+.ubic address{font-style:normal;color:var(--niebla)}
+.ubic address strong{display:block;color:var(--marfil);font-family:var(--serif);font-size:1.8rem;font-weight:600;margin-bottom:6px}
+@media(min-width:820px){.ubic{grid-template-columns:1fr 1.4fr;align-items:center}}
+
+footer{border-top:1px solid var(--linea);padding:36px 0 90px;color:var(--niebla);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* botón flotante */
+.flot{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo">Demo de diseño preparada para Major Padel Club. Los horarios y la grilla de turnos son un ejemplo.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="marca" href="#inicio">Major<small>PADEL CLUB</small></a>
+    <ul>
+      <li><a href="#club">El club</a></li>
+      <li><a href="#turnos">Turnos</a></li>
+      <li><a href="#reservar">Cómo reservar</a></li>
+      <li><a href="#donde">Dónde estamos</a></li>
+    </ul>
+    <a class="btn-mini" href="https://wa.me/message/ARIWSOJ25NHMM1" target="_blank" rel="noopener">Reservar</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#f1ece0" stroke-opacity=".28" stroke-width="2">
+        <rect x="120" y="60" width="560" height="480"/>
+        <line x1="120" y1="300" x2="680" y2="300" stroke-width="4"/>
+        <line x1="400" y1="60" x2="400" y2="540" stroke-opacity=".0"/>
+        <line x1="120" y1="190" x2="680" y2="190"/>
+        <line x1="120" y1="410" x2="680" y2="410"/>
+        <line x1="400" y1="190" x2="400" y2="410"/>
+      </g>
+    </svg>
+    <svg class="pelota" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#d9f24a"/><path d="M20 55c45 20 45 70 0 90M180 55c-45 20-45 70 0 90" fill="none" stroke="#f1ece0" stroke-width="7" stroke-linecap="round"/></svg>
+    <div class="wrap">
+      <h1>Major<span>Padel Club · Villa Carlos Paz</span></h1>
+      <p>Canchas profesionales, bar y quincho para después del partido, y clases para todos los niveles. El pádel que nos une, a dos pasos.</p>
+      <div class="acciones">
+        <a class="btn btn-wa" href="https://wa.me/message/ARIWSOJ25NHMM1" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+        <a class="btn btn-out" href="#turnos">Ver turnos</a>
+      </div>
+      <div class="datos">
+        <span>Brasil 438, Villa Carlos Paz</span>
+        <span>Inauguramos el 6 de diciembre</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="banda"><div class="wrap"><span>Canchas profesionales</span><span>Clases para todos</span><span>Bar y quincho</span><span>Vestuarios y duchas</span></div></div>
+
+  <section id="club" class="claro">
+    <div class="wrap">
+      <h2>Todo para jugar y quedarte</h2>
+      <p class="lead">Un complejo nuevo, pensado para que vengas a jugar, aprendas y te quedes un rato más.</p>
+
+      <article class="fila c-azul">
+        <div class="marco"><div class="foto">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#1f4fa3"/><rect x="40" y="30" width="320" height="240" fill="none" stroke="#fff" stroke-width="3"/><line x1="40" y1="150" x2="360" y2="150" stroke="#fff" stroke-width="5"/><line x1="40" y1="90" x2="360" y2="90" stroke="#fff" stroke-width="2"/><line x1="40" y1="210" x2="360" y2="210" stroke="#fff" stroke-width="2"/><line x1="200" y1="90" x2="200" y2="210" stroke="#fff" stroke-width="2"/><circle cx="270" cy="115" r="14" fill="#d9f24a"/></svg>
+          <img src="img/canchas.jpg" alt="Canchas de Major Padel Club" onerror="this.remove()">
+        </div></div>
+        <div class="txt"><h3>Canchas profesionales</h3><p>Jugá en canchas pensadas para el pádel de verdad, con la comodidad de un complejo recién inaugurado.</p>
+          <div class="chips"><span>Reservá por WhatsApp</span><span>Turnos todos los días</span></div></div>
+      </article>
+
+      <article class="fila inv c-lima">
+        <div class="marco"><div class="foto">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#f4ead2"/><circle cx="130" cy="130" r="62" fill="#fff" stroke="#14200a" stroke-width="8"/><path d="M85 100h90M80 130h100M85 160h90M110 78v104M140 78v104M170 85v90" stroke="#14200a" stroke-width="2.5" fill="none"/><rect x="123" y="190" width="14" height="80" rx="6" fill="#14200a" transform="rotate(-8 130 230)"/><circle cx="290" cy="110" r="34" fill="#d9f24a"/><path d="M262 92c22 8 22 28 0 36M318 92c-22 8-22 28 0 36" fill="none" stroke="#fff" stroke-width="4"/></svg>
+          <img src="img/profes.jpg" alt="Profesores de Major Padel Club" onerror="this.remove()">
+        </div></div>
+        <div class="txt"><h3>Profesores</h3><p>Clases para quienes recién empiezan y para quienes quieren subir de nivel. Consultá horarios por WhatsApp.</p>
+          <div class="chips"><span>Principiantes</span><span>Intermedios</span><span>Avanzados</span></div></div>
+      </article>
+
+      <article class="fila c-oro">
+        <div class="marco"><div class="foto">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#c8a45a"/><rect x="95" y="90" width="90" height="120" rx="10" fill="#fff4cf" stroke="#1a1405" stroke-width="6"/><rect x="95" y="90" width="90" height="38" rx="8" fill="#fff"/><path d="M185 115c35-5 35 60 0 55" fill="none" stroke="#1a1405" stroke-width="8"/><rect x="215" y="130" width="90" height="80" rx="10" fill="#7a2e12"/><path d="M230 120c0-20 14-22 14-40 12 12 24 22 14 40 14-4 22-18 22-28 14 18 12 48-8 52" fill="#ff7a59"/></svg>
+          <img src="img/bar.jpg" alt="Bar y quincho de Major Padel Club" onerror="this.remove()">
+        </div></div>
+        <div class="txt"><h3>Bar y quincho</h3><p>Después del partido, el tercer tiempo. Algo para tomar, algo para comer y buena compañía.</p>
+          <div class="chips"><span>Bar</span><span>Quincho</span><span>Tercer tiempo</span></div></div>
+      </article>
+
+      <article class="fila inv c-coral" style="margin-bottom:0">
+        <div class="marco"><div class="foto">
+          <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#ff7a59"/><g fill="#1f4fa3" stroke="#fff" stroke-width="4"><rect x="30" y="60" width="60" height="190" rx="6"/><rect x="100" y="60" width="60" height="190" rx="6"/><rect x="170" y="60" width="60" height="190" rx="6"/></g><g fill="#fff"><circle cx="60" cy="110" r="5"/><circle cx="130" cy="110" r="5"/><circle cx="200" cy="110" r="5"/></g><path d="M290 70h60v20h-60zM320 90v30" stroke="#fff" stroke-width="8" fill="none"/><g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M296 130v26M320 135v30M344 130v26"/></g></svg>
+          <img src="img/vestuarios.jpg" alt="Vestuarios y duchas" onerror="this.remove()">
+        </div></div>
+        <div class="txt"><h3>Vestuarios y duchas</h3><p>Cambiate antes y después de jugar, con baños, vestuarios y duchas a mano.</p>
+          <div class="chips"><span>Vestuarios</span><span>Duchas</span><span>Baños</span></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="turnos">
+    <div class="wrap">
+      <h2>Elegí tu turno</h2>
+      <p class="lead">Mirá qué horarios hay libres y reservá en un toque. Se actualiza con la planilla del club.</p>
+      <div class="panel">
+        <div class="dias" id="dias" role="group" aria-label="Elegí el día"></div>
+        <div class="grilla"><table id="tabla"></table></div>
+        <div class="resumen">
+          <p id="sel">Elegí un horario libre para reservar.</p>
+          <a class="btn btn-wa" id="btnRes" href="https://wa.me/message/ARIWSOJ25NHMM1" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+        </div>
+        <p class="nota">Ejemplo ilustrativo de cómo se vería la grilla de turnos. Los horarios reales los define el club.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservar" class="claro">
+    <div class="wrap">
+      <h2>Cómo reservar</h2>
+      <p class="lead">Sin llamadas ni esperas.</p>
+      <ol class="pasos">
+        <li><h3>Mirá los turnos</h3><p>Entrá a esta página y fijate qué cancha y qué horario te quedan cómodos.</p></li>
+        <li><h3>Escribinos</h3><p>Tocá el botón de WhatsApp y mandanos el día, la hora y la cancha que elegiste.</p></li>
+        <li><h3>Confirmá y jugá</h3><p>Te confirmamos el turno y te esperamos en Brasil 438.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="donde" style="padding-top:0">
+    <div class="wrap">
+      <h2>Dónde estamos</h2>
+      <div class="ubic">
+        <address><strong>Brasil 438</strong>Villa Carlos Paz, Córdoba<br><br>
+          <a href="https://www.instagram.com/majorpadelclub" target="_blank" rel="noopener">Instagram @majorpadelclub</a><br>
+          <a href="https://wa.me/message/ARIWSOJ25NHMM1" target="_blank" rel="noopener">WhatsApp del club</a>
+        </address>
+        <iframe title="Mapa de Major Padel Club" loading="lazy" src="https://maps.google.com/maps?q=Brasil%20438%2C%20Villa%20Carlos%20Paz&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Major Padel Club · Villa Carlos Paz</span>
+    <span>Demo de diseño</span>
+  </div>
+</footer>
+
+<a class="btn btn-wa flot" href="https://wa.me/message/ARIWSOJ25NHMM1" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const canchas=["Cancha 1","Cancha 2","Cancha 3"];
+const horas=["18:00","19:30","21:00","22:30"];
+const nombres=["Hoy","Mañana","Pasado"];
+const d=new Date();
+const dias=nombres.map((n,i)=>{const f=new Date(d);f.setDate(d.getDate()+i);
+  const t=f.toLocaleDateString("es-AR",{weekday:"short",day:"numeric"});
+  return i<2?n+" · "+t:t.charAt(0).toUpperCase()+t.slice(1)});
+// ocupados de ejemplo: [dia][cancha] = horas ocupadas
+const ocup=[{0:[0,1],1:[1],2:[0,2,3]},{0:[2],1:[0,3],2:[]},{0:[],1:[1,2],2:[0]}];
+let dia=0,sel=null;
+const $d=document.getElementById("dias"),$t=document.getElementById("tabla"),
+$s=document.getElementById("sel"),$b=document.getElementById("btnRes");
+function pintaDias(){
+  $d.innerHTML="";
+  dias.forEach((t,i)=>{const b=document.createElement("button");b.className="dia";b.textContent=t;
+    b.setAttribute("aria-pressed",i===dia);b.onclick=()=>{dia=i;sel=null;render()};$d.appendChild(b)});
+}
+function render(){
+  pintaDias();
+  let h="<tr><th></th>"+horas.map(x=>"<th>"+x+"</th>").join("")+"</tr>";
+  canchas.forEach((c,ci)=>{
+    h+="<tr><td>"+c+"</td>";
+    horas.forEach((x,hi)=>{
+      const o=(ocup[dia][ci]||[]).includes(hi);
+      const on=sel&&sel.c===ci&&sel.h===hi;
+      h+='<td><button class="slot" data-c="'+ci+'" data-h="'+hi+'" aria-pressed="'+on+'"'+(o?" disabled":"")+'>'+(o?"Ocupado":"Libre")+'</button></td>';
+    });
+    h+="</tr>";
+  });
+  $t.innerHTML=h;
+  $t.querySelectorAll(".slot:not([disabled])").forEach(b=>b.onclick=()=>{
+    sel={c:+b.dataset.c,h:+b.dataset.h};render();
+  });
+  if(sel){
+    const txt="Hola! Quiero reservar la "+canchas[sel.c]+" el "+dias[dia]+" a las "+horas[sel.h]+".";
+    $s.innerHTML="Elegiste: <strong>"+canchas[sel.c]+", "+dias[dia]+", "+horas[sel.h]+"</strong>";
+    $b.textContent="Reservar este turno";
+  } else {
+    $s.textContent="Elegí un horario libre para reservar.";
+    $b.textContent="Reservar por WhatsApp";
+  }
+}
+render();
+</script>
+</body>
+</html>
